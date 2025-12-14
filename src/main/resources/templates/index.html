@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Moviebook Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" th:href="@{/css/style.css}">
+	
+
+</head>
+<script th:src="@{/js/script.js}"></script>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/">Moviebook</a>
+        <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="/movies">Movies</a></li>
+                <li class="nav-item"><a class="nav-link" href="/movies/add">Add Movie</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container text-center mt-5">
+    <h1 class="display-4">Welcome to Moviebook</h1>
+    <p class="lead">View and manage your movie collection easily</p>
+    <a class="btn btn-primary btn-lg me-2" href="/movies">View Movies</a>
+    <a class="btn btn-success btn-lg" href="/movies/add">Add Movie</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

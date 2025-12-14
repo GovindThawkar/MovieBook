@@ -1,0 +1,26 @@
+/* src/main/resources/static/css/style.css */
+
+/* Body background */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Table styling */
+.table-hover tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+/* Buttons spacing */
+.btn {
+    margin-right: 5px;
+}
+
+/* Header spacing */
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+/* Form inputs */
+.form-control {
+    max-width: 400px;
+}
